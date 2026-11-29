@@ -41,6 +41,151 @@ document.documentElement.dataset.theme=t;})();
  "alumniOf":{"@type":"CollegeOrUniversity","name":"St. Peter's Institute of Higher Education and Research"},
  "knowsAbout":["Operations management","Supply chain","Procurement","ERP and SAP programmes","Programme and project management","PMO governance","Logistics and EXIM","FMCG and manufacturing","Construction project management","AI-enabled transformation"]
 }</script>
+
+<style id="hero-layout-fix">
+/* Hero: bright, full-width banner with the headline placed over the image. */
+.hero.hero-banner {
+  display: block !important;
+  position: relative !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: #071428 !important;
+}
+.hero-banner .hero-media {
+  display: block !important;
+  position: relative !important;
+  inset: auto !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  opacity: 1 !important;
+  overflow: hidden !important;
+  line-height: 0 !important;
+  background: #102b49 !important;
+}
+.hero-banner .hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(90deg,
+    rgba(4, 16, 34, .24) 0%,
+    rgba(4, 16, 34, .14) 42%,
+    rgba(4, 16, 34, .035) 76%,
+    rgba(4, 16, 34, 0) 100%);
+}
+.hero-banner .hero-media img {
+  position: relative !important;
+  inset: auto !important;
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  opacity: 1 !important;
+  filter: brightness(1.30) contrast(1.04) saturate(1.10) !important;
+}
+.hero-banner-copy {
+  position: absolute;
+  z-index: 2;
+  left: max(24px, calc((100% - 1160px) / 2));
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(62%, 760px);
+  padding: 12px 0;
+  color: #fff;
+  line-height: 1.25;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, .48);
+}
+.hero-banner-copy .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px;
+  padding: 9px 15px;
+  border: 1px solid rgba(255,255,255,.42);
+  border-radius: 999px;
+  background: rgba(5, 20, 40, .54);
+  color: #fff !important;
+  font-size: clamp(12px, 1.2vw, 16px);
+  font-weight: 700;
+  letter-spacing: .09em;
+  line-height: 1.35;
+  backdrop-filter: blur(5px);
+}
+.hero-banner-copy .eyebrow .pulse {
+  flex: 0 0 auto;
+}
+.hero-banner-copy h1 {
+  max-width: 760px;
+  margin: 0;
+  color: #fff !important;
+  font-size: clamp(30px, 4.2vw, 62px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -.035em;
+}
+.hero-banner-copy h1 span {
+  display: block;
+  margin-top: 8px;
+  color: #ffd77f !important;
+}
+.hero-intro {
+  position: relative !important;
+  inset: auto !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: clamp(30px, 4vw, 52px) max(24px, calc((100% - 1160px) / 2)) !important;
+  background: #071a31 !important;
+  color: #edf4ff !important;
+  box-sizing: border-box;
+}
+.hero-intro .hero-copy {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  color: #edf4ff !important;
+}
+.hero-intro .hero-lead,
+.hero-intro .hero-note,
+.hero-intro .hero-facts {
+  color: #edf4ff !important;
+}
+.hero-intro .hero-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 26px;
+}
+@media (max-width: 700px) {
+  .hero-banner-copy {
+    left: 20px;
+    width: calc(100% - 40px);
+  }
+  .hero-banner-copy .eyebrow {
+    margin-bottom: 10px;
+    padding: 6px 10px;
+    font-size: 10px;
+    letter-spacing: .045em;
+  }
+  .hero-banner-copy h1 {
+    max-width: 92%;
+    font-size: clamp(23px, 5.6vw, 38px);
+  }
+  .hero-banner-copy h1 span { margin-top: 4px; }
+  .hero-intro { padding: 28px 22px !important; }
+}
+@media (max-width: 420px) {
+  .hero-banner-copy { left: 15px; width: calc(100% - 30px); }
+  .hero-banner-copy .eyebrow { font-size: 9px; gap: 6px; }
+  .hero-banner-copy h1 { font-size: clamp(20px, 5.5vw, 26px); }
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -59,12 +204,17 @@ document.documentElement.dataset.theme=t;})();
 </header>
 
 <main id="main">
-<section class="hero" id="home">
- <div class="hero-media"><img src="assets/vb-banner.webp" width="2048" height="768" alt="Venkateswara Rao Banday in a navy suit, with the London skyline and a global network map behind him" fetchpriority="high"></div>
- <div class="hero-inner">
-  <div class="hero-copy">
+<section class="hero hero-banner" id="home">
+ <div class="hero-media">
+  <img src="assets/vb-banner.webp" width="2048" height="768" alt="Venkateswara Rao Banday in a navy suit, with the London skyline and a global network map behind him" fetchpriority="high">
+  <div class="hero-banner-copy">
    <div class="eyebrow"><span class="pulse"></span> Programme · Operations · Digital Innovation</div>
-   <h1>Leading transformation. <span>Delivering measurable outcomes.</span></h1>
+   <h1>Leading transformation.<br><span>Delivering measurable outcomes.</span></h1>
+  </div>
+ </div>
+</section>
+<div class="hero-inner hero-intro">
+  <div class="hero-copy">
    <p class="hero-lead">I’m Venkateswara Rao Banday (VB) — a senior programme, operations and transformation leader with 30+ years across IT/ERP, supply chain, logistics, FMCG and manufacturing. I turn complex portfolios into measurable business outcomes, combining disciplined delivery with practical digital innovation.</p>
    <div class="hero-facts"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> London, United Kingdom</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> Right to work in the UK and India · No visa sponsorship required</span></div>
    <div class="hero-actions">
@@ -74,8 +224,7 @@ document.documentElement.dataset.theme=t;})();
    </div>
    <p class="hero-note">I build practical digital tools, share knowledge freely and help teams turn strategy into delivery.</p>
   </div>
- </div>
-</section>
+</div>
 
 <section class="metrics" aria-label="Career at a glance"><div class="metrics-grid"><div class="metric"><strong data-count="30" data-prefix="" data-suffix="+">30+</strong><span>Years of experience</span></div><div class="metric"><strong data-count="50" data-prefix="₹" data-suffix="Cr+">₹50Cr+</strong><span>Portfolio managed</span></div><div class="metric"><strong data-count="20" data-prefix="₹" data-suffix="Cr+">₹20Cr+</strong><span>Cost savings delivered</span></div><div class="metric"><strong data-count="10" data-prefix="" data-suffix="+">10+</strong><span>Countries operated</span></div><div class="metric"><strong data-count="50" data-prefix="" data-suffix="+">50+</strong><span>Certifications &amp; learning</span></div></div></section>
 <div class="sectors"><div class="wrap"><div class="sector-row" aria-label="Sectors"><span>Supply Chain</span><span>Procurement</span><span>FMCG &amp; Manufacturing</span><span>ERP / SAP</span><span>Logistics &amp; EXIM</span><span>Warehousing</span><span>Construction</span><span>Programme &amp; PMO</span><span>AI-enabled Transformation</span></div></div></div>
