@@ -25,13 +25,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="assets/styles.css">
-<script>
-document.documentElement.classList.add('js');
-(function(){var t;try{t=localStorage.getItem('vb-theme')}catch(e){}
-if(!t)t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';
-document.documentElement.dataset.theme=t;})();
-</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap">
+<script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">{
  "@context":"https://schema.org","@type":"Person","name":"Venkateswara Rao Banday","alternateName":"VB",
  "jobTitle":"Multi-Sector Operations & Business Transformation Leader",
@@ -42,149 +37,267 @@ document.documentElement.dataset.theme=t;})();
  "knowsAbout":["Operations management","Supply chain","Procurement","ERP and SAP programmes","Programme and project management","PMO governance","Logistics and EXIM","FMCG and manufacturing","Construction project management","AI-enabled transformation"]
 }</script>
 
-<style id="hero-layout-fix">
-/* Hero: bright, full-width banner with the headline placed over the image. */
-.hero.hero-banner {
-  display: block !important;
-  position: relative !important;
-  height: auto !important;
-  min-height: 0 !important;
-  padding: 0 !important;
-  overflow: hidden !important;
-  background: #071428 !important;
-}
-.hero-banner .hero-media {
-  display: block !important;
-  position: relative !important;
-  inset: auto !important;
-  width: 100% !important;
-  height: auto !important;
-  min-height: 0 !important;
-  opacity: 1 !important;
-  overflow: hidden !important;
-  line-height: 0 !important;
-  background: #102b49 !important;
-}
-.hero-banner .hero-media::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background: linear-gradient(90deg,
-    rgba(4, 16, 34, .24) 0%,
-    rgba(4, 16, 34, .14) 42%,
-    rgba(4, 16, 34, .035) 76%,
-    rgba(4, 16, 34, 0) 100%);
-}
-.hero-banner .hero-media img {
-  position: relative !important;
-  inset: auto !important;
-  display: block !important;
-  width: 100% !important;
-  height: auto !important;
-  max-height: none !important;
-  object-fit: contain !important;
-  object-position: center !important;
-  opacity: 1 !important;
-  filter: brightness(1.30) contrast(1.04) saturate(1.10) !important;
-}
-.hero-banner-copy {
-  position: absolute;
-  z-index: 2;
-  left: max(24px, calc((100% - 1160px) / 2));
-  top: 50%;
-  transform: translateY(-50%);
-  width: min(62%, 760px);
-  padding: 12px 0;
-  color: #fff;
-  line-height: 1.25;
-  text-shadow: 0 2px 18px rgba(0, 0, 0, .48);
-}
-.hero-banner-copy .eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0 0 18px;
-  padding: 9px 15px;
-  border: 1px solid rgba(255,255,255,.42);
-  border-radius: 999px;
-  background: rgba(5, 20, 40, .54);
-  color: #fff !important;
-  font-size: clamp(12px, 1.2vw, 16px);
-  font-weight: 700;
-  letter-spacing: .09em;
-  line-height: 1.35;
-  backdrop-filter: blur(5px);
-}
-.hero-banner-copy .eyebrow .pulse {
-  flex: 0 0 auto;
-}
-.hero-banner-copy h1 {
-  max-width: 760px;
-  margin: 0;
-  color: #fff !important;
-  font-size: clamp(30px, 4.2vw, 62px);
-  font-weight: 800;
-  line-height: 1.08;
-  letter-spacing: -.035em;
-}
-.hero-banner-copy h1 span {
-  display: block;
-  margin-top: 8px;
-  color: #ffd77f !important;
-}
-.hero-intro {
-  position: relative !important;
-  inset: auto !important;
-  display: block !important;
-  width: 100% !important;
-  max-width: none !important;
-  margin: 0 !important;
-  padding: clamp(30px, 4vw, 52px) max(24px, calc((100% - 1160px) / 2)) !important;
-  background: #071a31 !important;
-  color: #edf4ff !important;
-  box-sizing: border-box;
-}
-.hero-intro .hero-copy {
-  width: 100%;
-  max-width: 1050px;
-  margin: 0 auto;
-  color: #edf4ff !important;
-}
-.hero-intro .hero-lead,
-.hero-intro .hero-note,
-.hero-intro .hero-facts {
-  color: #edf4ff !important;
-}
-.hero-intro .hero-facts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px 26px;
-}
-@media (max-width: 700px) {
-  .hero-banner-copy {
-    left: 20px;
-    width: calc(100% - 40px);
-  }
-  .hero-banner-copy .eyebrow {
-    margin-bottom: 10px;
-    padding: 6px 10px;
-    font-size: 10px;
-    letter-spacing: .045em;
-  }
-  .hero-banner-copy h1 {
-    max-width: 92%;
-    font-size: clamp(23px, 5.6vw, 38px);
-  }
-  .hero-banner-copy h1 span { margin-top: 4px; }
-  .hero-intro { padding: 28px 22px !important; }
-}
-@media (max-width: 420px) {
-  .hero-banner-copy { left: 15px; width: calc(100% - 30px); }
-  .hero-banner-copy .eyebrow { font-size: 9px; gap: 6px; }
-  .hero-banner-copy h1 { font-size: clamp(20px, 5.5vw, 26px); }
-}
+<style id="vb-site">
+:root{--bg:#0a1a33;--bg2:#0d2142;--c1:#18365f;--c2:#0f2749;--line:#3a5b87;--ink:#f7faff;--mute:#d3dff0;--gold:#f5c96a;--gold2:#ffe29a;--cyan:#5fe0f5;--blue:#9cc4ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "DM Sans",system-ui,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:Manrope,"DM Sans",Arial,sans-serif;margin:0;color:#fff;line-height:1.14}
+p{margin:0 0 14px;color:var(--mute)}
+ul{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.skip-link{position:absolute;left:-999px}.skip-link:focus{left:12px;top:12px;background:var(--gold);color:#10223d;padding:8px 12px;z-index:100;border-radius:8px}
+.i{width:1.1em;height:1.1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.16em;flex:none}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(7,20,40,.94);backdrop-filter:blur(14px);border-bottom:1px solid #27466f}
+.topbar-inner{display:flex;align-items:center;gap:16px;max-width:1320px;margin:0 auto;padding:11px 24px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--gold2),var(--gold) 60%,#d49b2e);color:#10223d;font:800 15px Manrope}
+.brand-name{font:800 17px Manrope;color:#fff;letter-spacing:-.3px;white-space:nowrap}.brand-name b{color:var(--gold)}
+.nav{display:flex;align-items:center;gap:2px 16px;margin-left:auto;font-size:13px;font-weight:700}
+.nav a{white-space:nowrap;text-decoration:none;color:#e3ecf8;padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+.nav a:hover,.nav a.on{color:var(--gold);border-color:var(--gold)}
+.nav a.btn{border:0;padding:9px 14px;color:#10223d}.nav a.btn:hover{color:#10223d;filter:brightness(1.06)}
+.tools{display:flex;gap:8px}
+.icon-btn{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid #4a6d9a;background:rgba(255,255,255,.04);color:#fff;cursor:pointer}
+.icon-btn:hover{border-color:var(--gold);color:var(--gold)}
+.menu-toggle{display:none}
+.progress{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--cyan))}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font:800 14px "DM Sans",Arial,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,filter .18s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold,.btn-primary{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,#e0a936);color:#10223d;box-shadow:0 8px 22px rgba(245,201,106,.26)}
+.btn-outline,.btn-outline-light{background:rgba(255,255,255,.05);border-color:#8fb0d6;color:#fff}
+.btn-outline:hover,.btn-outline-light:hover{border-color:var(--gold);color:var(--gold)}
+.btn-sm{padding:9px 14px;font-size:13px}
+/* hero */
+.banner-frame{position:relative;background:#061a37;border-bottom:3px solid var(--gold);line-height:0}
+.banner-frame img{display:block;width:100%;height:auto;max-height:620px;object-fit:cover;object-position:78% 30%}
+.banner-frame::after{content:"";position:absolute;inset:auto 0 0 0;height:60px;background:linear-gradient(180deg,transparent,rgba(10,26,51,.55));pointer-events:none}
+.hero-panel{background:radial-gradient(900px 420px at 90% 0,rgba(95,224,245,.13),transparent 62%),radial-gradient(700px 400px at 0 100%,rgba(245,201,106,.1),transparent 60%),linear-gradient(135deg,#0e2444,#133259);padding:58px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.45fr .55fr;gap:44px;align-items:start}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:7px 15px;border:1px solid rgba(245,201,106,.55);border-radius:999px;background:rgba(245,201,106,.09);color:var(--gold);font:800 12px Manrope;letter-spacing:.16em;text-transform:uppercase}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(245,201,106,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(245,201,106,0)}100%{box-shadow:0 0 0 0 rgba(245,201,106,0)}}
+.hero h1{font-size:clamp(38px,5.4vw,68px);font-weight:800;letter-spacing:-.03em;margin:18px 0 12px}
+.h1 span,.hero h1 span,.h2 em{font-style:normal;background:linear-gradient(90deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.vb-sub{color:#e4edf8;font-weight:600;font-size:15px;margin:0 0 20px}
+.hero-lead{font-size:17px;color:#f0f5fc;max-width:780px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin:18px 0 0;color:#ffe9b5;font-weight:700;font-size:14px}
+.hero-facts span{display:inline-flex;gap:8px;align-items:center}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-side{padding:24px;border:1px solid rgba(245,201,106,.5);border-radius:18px;background:rgba(6,19,38,.55);box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.hero-side strong{display:block;color:var(--gold);font:800 15px Manrope;margin-bottom:10px;letter-spacing:.02em}
+.hero-side p{font-size:14.5px;color:#e7eff9}
+.hero-side .chips{margin-top:12px}
+/* metrics */
+.metrics{background:var(--bg2);border-bottom:1px solid #27466f;padding:30px 0 6px}
+.metrics-grid{max-width:1180px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.metric{text-align:center;padding:18px 8px;border-radius:14px;border:1px solid #416794;background:linear-gradient(160deg,#18365f,#0f2749);box-shadow:0 10px 26px rgba(0,0,0,.22)}
+.metric strong{display:block;font:800 clamp(24px,2.6vw,32px) Manrope;color:var(--gold);line-height:1.1}
+.metric span{display:block;margin-top:6px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#dbe6f4}
+.sectors{background:var(--bg2);padding:6px 0 28px}
+.sector-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:1180px;margin:0 auto;padding:14px 24px 0}
+.sector-row span{padding:8px 16px;border-radius:999px;border:1px solid #4b6f9c;background:rgba(255,255,255,.04);font-weight:700;font-size:13.5px;color:#e7f0fa}
+/* sections */
+.section,.vb-sec{position:relative;padding:86px 0;background:var(--bg);border-top:1px solid #1f3d66;overflow:hidden}
+.section::before,.vb-sec::before{content:"";position:absolute;right:-160px;top:-160px;width:420px;height:420px;background:radial-gradient(circle,rgba(245,201,106,.09),transparent 65%);pointer-events:none}
+.section>*,.vb-sec>*{position:relative}
+.section.alt,.vb-sec#leadership{background:linear-gradient(180deg,#0d2142,#0a1c3a)}
+.section-head,.vb-head{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:end;margin-bottom:38px}
+.vb-head{display:block;max-width:780px}
+.section-head p,.vb-head p{margin:0;font-size:16.5px}
+.kicker{display:flex;align-items:center;gap:10px;margin-bottom:12px;font:800 11.5px Manrope;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.kicker::before{content:"";width:28px;height:2px;background:var(--gold)}
+.h2,.vb-head h2{font-size:clamp(28px,3.6vw,46px);font-weight:800;letter-spacing:-.02em;color:#fff}
+.vb-head h2 em{font-style:normal;background:linear-gradient(90deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.vb-orn{display:flex;align-items:center;gap:16px;max-width:520px;margin:0 auto;padding:30px 24px 0;color:var(--gold);background:var(--bg)}
+.vb-orn::before,.vb-orn::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold))}
+.vb-orn::after{transform:scaleX(-1)}
+.vb-orn svg{width:66px;height:30px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+/* cards */
+.impact-card,.biz-card,.role-card,.cap-card,.cred-card,.app-card,.doc-card,.t-card,.snapshot,.principle,.contact-card,.vb-card,.vb-video,.pillar,.faq details,.final-note{background:linear-gradient(150deg,var(--c1),var(--c2));border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .22s,border-color .22s,box-shadow .22s;box-shadow:0 10px 28px rgba(0,0,0,.2)}
+.impact-card:hover,.biz-card:hover,.role-card:hover,.cap-card:hover,.app-card:hover,.doc-card:hover,.vb-card:hover,.vb-video:hover,.contact-card:hover,.principle:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 18px 40px rgba(0,0,0,.32)}
+.impact-card h3,.biz-card h3,.role-card h3,.cap-card h3,.cred-card h3,.app-card h3,.doc-card h3,.t-card h3,.snapshot h3,.vb-card h3,.vb-video h3,.pillar h3{font-size:19px;margin-bottom:8px;color:#fff}
+.impact-card p,.biz-card p,.role-card p,.cap-card p,.app-card p,.doc-card p,.t-card p,.snapshot p,.vb-card p,.vb-video p,.pillar p{font-size:14.8px;color:#dbe6f4}
+.impact-grid,.biz-grid,.cap-grid,.apps-grid,.show-grid,.vb-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.role-grid,.cred-grid,.doc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.big{display:block;font:800 clamp(36px,4vw,50px) Manrope;line-height:1;color:var(--gold);margin-bottom:14px}
+.ic,.app-icon,.doc-ic{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:rgba(245,201,106,.14);color:var(--gold);flex:none;font-size:20px}
+.cap-card .ic,.principle .ic{margin-bottom:14px}
+.role-card{display:flex;gap:16px;align-items:flex-start}
+.role-card small{display:block;color:var(--gold);font:800 11px Manrope;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.tag{display:inline-block;margin-bottom:12px;padding:5px 11px;border-radius:999px;background:var(--gold);color:#10223d;font:800 10.5px Manrope;letter-spacing:.06em;text-transform:uppercase}
+.impact-pill{margin-top:12px;padding:10px 12px;border-radius:10px;border:1px solid rgba(245,201,106,.5);background:rgba(245,201,106,.1);color:#ffe9b5;font-weight:700;font-size:13.5px}
+.principles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.principle{padding:20px}.principle strong{display:block;font:800 17px Manrope;color:#fff;margin-bottom:4px}.principle span{font-size:14px;color:#dbe6f4}
+/* about */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:start}
+.about-copy .h2{margin-bottom:18px}.footnote{margin-top:20px;font-size:14px;color:#cfddf0}.about-copy .lead{font-size:19px;color:#f0f5fc;font-weight:500}
+.about-copy p{font-size:16px}
+.vb-portrait{display:flex;align-items:center;gap:16px;margin-top:22px}
+.vb-portrait img{width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:3px solid var(--gold);box-shadow:0 0 0 6px rgba(245,201,106,.18),0 12px 28px rgba(0,0,0,.4)}
+.signoff{font:800 22px Manrope;color:var(--gold)}.signoff span{font:500 15px "DM Sans";color:#dbe6f4}
+.snapshot{border-color:rgba(245,201,106,.5)}
+.snapshot dl{margin:14px 0 18px}
+.row{display:grid;grid-template-columns:118px 1fr;gap:12px;padding:12px 0;border-top:1px solid #335580}
+.row dt{font:800 11px Manrope;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.row dd{margin:0;color:#fff;font-size:14.5px}
+.snapshot-actions{display:flex;gap:10px;flex-wrap:wrap}
+/* timeline */
+.timeline{position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--gold),rgba(245,201,106,.15))}
+.t-item{position:relative;margin-bottom:20px}
+.t-item::before{content:"";position:absolute;left:-34px;top:26px;width:21px;height:21px;border-radius:50%;background:var(--bg);border:4px solid var(--gold);box-shadow:0 0 0 5px rgba(245,201,106,.15)}
+.t-date{display:inline-block;margin-bottom:10px;padding:5px 12px;border-radius:999px;background:rgba(245,201,106,.14);border:1px solid rgba(245,201,106,.5);color:var(--gold2);font:800 12px Manrope;letter-spacing:.06em;text-transform:uppercase}
+.t-org{color:var(--cyan);font-weight:700;font-size:14px;margin:-2px 0 10px}
+.t-card ul,.app-card ul{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}
+.t-card li,.app-card li{display:flex;gap:10px;align-items:flex-start;color:#e6eef9;font-size:14.5px}
+.t-card li .i,.app-card li .i{color:var(--gold);margin-top:5px}
+/* filters */
+.tools-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;margin-bottom:26px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filter{padding:8px 15px;border-radius:999px;border:1px solid #4b6f9c;background:transparent;color:#e3ecf8;font:700 13px "DM Sans";cursor:pointer;transition:.18s}
+.filter:hover{border-color:var(--gold);color:var(--gold)}
+.filter[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#10223d}
+.search{display:flex;align-items:center;gap:8px;padding:9px 15px;border-radius:999px;border:1px solid #4b6f9c;background:#0f2749;color:var(--gold)}
+.search input{background:transparent;border:0;color:#fff;font:15px "DM Sans";min-width:190px;outline:0}
+.search input::placeholder{color:#a9bdd6}
+.empty{padding:20px;text-align:center;color:var(--gold)}
+/* apps */
+.app-card{display:flex;flex-direction:column}
+.app-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.badge{padding:5px 11px;border-radius:999px;background:rgba(95,224,245,.13);border:1px solid rgba(95,224,245,.45);color:var(--cyan);font:800 11px Manrope;letter-spacing:.06em;text-transform:uppercase}
+.badge.soft{background:rgba(245,201,106,.12);border-color:rgba(245,201,106,.5);color:var(--gold2)}
+.app-link{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;margin-top:auto;padding:9px 15px;border-radius:10px;border:1px solid var(--gold);color:var(--gold);font-weight:800;font-size:13.5px;text-decoration:none;transition:.18s}
+.app-link:hover{background:var(--gold);color:#10223d}
+.app-card p{flex:1}
+.more-card{justify-content:space-between;border-style:dashed;border-color:rgba(245,201,106,.6)}
+.sub-head{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;margin:58px 0 24px;flex-wrap:wrap}
+.sub-head h3{font-size:28px}.sub-head p{max-width:480px;margin:0}
+/* credentials */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:7px 13px;border-radius:999px;border:1px solid #4b6f9c;background:rgba(255,255,255,.04);color:#e7f0fa;font-weight:600;font-size:13.5px}
+.chips.hl span{border-color:rgba(245,201,106,.6);color:#ffe9b5;background:rgba(245,201,106,.09)}
+.edu{padding:12px 0;border-top:1px solid #335580}.edu strong{display:block;color:#fff;font-size:15px}.edu span{color:#cfddf0;font-size:14px}
+.langs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 6px}
+.langs div{padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.05);border:1px solid #3a5b87}.langs b{display:block;color:#fff}.langs span{font-size:13px;color:var(--gold2)}
+.sub{margin-top:18px}
+/* docs */
+.doc-card{display:flex;gap:18px}
+.doc-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.doc-links a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:10px;border:1px solid var(--blue);color:#fff;font-weight:800;font-size:13.5px;text-decoration:none}
+.doc-links a:hover{border-color:var(--gold);color:var(--gold)}.doc-links small{color:#b8cce6;font-weight:600}
+/* build/share band + toastmasters */
+.band{background:linear-gradient(135deg,#112f57,#0a1c38)}
+.band-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.band-values{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.band-values span{display:inline-flex;gap:8px;align-items:center;padding:8px 14px;border-radius:999px;border:1px solid rgba(245,201,106,.5);color:#ffe9b5;font-weight:700;font-size:13.5px}
+.pillars{display:grid;gap:14px}.pillar{display:flex;gap:16px;padding:20px}.n{font:800 22px Manrope;color:var(--gold)}
+.tm{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;margin-top:46px;padding:28px;border:1px solid var(--gold);border-radius:20px;background:linear-gradient(135deg,rgba(245,201,106,.14),rgba(95,224,245,.06));box-shadow:0 18px 44px rgba(0,0,0,.28)}
+.badge-gold{padding:9px 15px;border-radius:999px;background:var(--gold);color:#10223d;font:800 12px Manrope;letter-spacing:.1em;white-space:nowrap}
+.tm h3{font-size:22px;margin-bottom:8px}.tm p{font-size:15px;color:#e6eef9}
+.tm>a{color:var(--gold);font-weight:800;text-decoration:none;white-space:nowrap}
+.pathways{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px}
+.pw{padding:14px 16px;border-radius:14px;border:1px solid rgba(245,201,106,.45);background:rgba(6,19,38,.45);min-width:240px}
+.pw b{display:block;color:#fff;font:800 14px Manrope;margin-bottom:10px}
+.steps{display:flex;gap:6px;align-items:center;margin-bottom:8px}
+.steps i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font:800 12px Manrope;font-style:normal;border:2px solid #4b6f9c;color:#a9bdd6}
+.steps i.done{background:var(--gold);border-color:var(--gold);color:#10223d}
+.steps i.now{border-color:var(--gold);color:var(--gold);box-shadow:0 0 0 4px rgba(245,201,106,.2);animation:pulse 2s infinite}
+.pw small{color:#dbe6f4;font-size:13px}
+.pw .bar{height:8px;border-radius:8px;background:#27466f;overflow:hidden;margin-bottom:8px}.pw .bar i{display:block;height:100%;width:38%;background:linear-gradient(90deg,var(--gold),var(--cyan));border-radius:8px;animation:slide 2.4s ease-in-out infinite alternate}
+@keyframes slide{to{margin-left:62%}}
+/* faq */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq details{padding:0}
+.faq summary{cursor:pointer;list-style:none;padding:18px 24px;font:800 16.5px Manrope;color:#fff;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--gold)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 24px 20px;margin:0}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.where{display:flex;gap:8px;align-items:center;color:var(--cyan);font-weight:700;margin:16px 0 8px}
+.profile-id,.work-authorisation{font-size:14.5px}.profile-id a{color:var(--gold)}.work-authorisation strong{color:#ffe9b5}
+.contact-list{display:grid;gap:12px}
+.contact-card{display:flex;align-items:center;gap:16px;padding:16px 20px;text-decoration:none}
+.contact-card small{display:block;font:800 11px Manrope;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.contact-card strong{color:#fff;font-size:16px}.contact-card .go{margin-left:auto;color:var(--gold)}
+.contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.final-note{display:flex;gap:12px;align-items:center;margin-top:34px;padding:18px 22px;color:#e6eef9}.final-note .i{color:var(--cyan)}
+/* footer */
+.footer{background:#061326;border-top:1px solid #27466f;padding:38px 0 90px}
+.footer-inner{max-width:1180px;margin:0 auto;padding:0 24px;display:grid;gap:14px;justify-items:start}
+.footer p{margin:0;color:#cfdcec}.footer small{color:#a9bdd6}
+.footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a{display:inline-flex;gap:8px;align-items:center;text-decoration:none;color:#e3ecf8;font-weight:700}.footer-links a:hover{color:var(--gold)}
+/* floating */
+.float-contact{position:fixed;right:20px;bottom:22px;z-index:40;display:inline-flex;gap:8px;align-items:center;padding:12px 18px;border-radius:999px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#10223d;font-weight:800;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.to-top{position:fixed;right:22px;bottom:80px;z-index:40;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#061326;border:2px solid var(--gold);color:var(--gold);opacity:0;pointer-events:none;transition:.25s}
+.to-top.on{opacity:1;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);z-index:80;padding:12px 20px;border-radius:12px;background:var(--gold);color:#10223d;font-weight:800;opacity:0;pointer-events:none;transition:.3s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.vb-dock{display:none}
+/* leadership library + operations/IT */
+.vb-wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.vb-card .sub{margin:0 0 12px;color:var(--blue);font-weight:600;font-size:14.5px}
+.vb-card ul{list-style:none;padding:0;margin:0}
+.vb-card li{position:relative;padding:9px 0 9px 22px;border-top:1px solid #335580;color:#e6eef9;font-size:15px}
+.vb-card li::before{content:"";position:absolute;left:2px;top:17px;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.vb-card li b{color:var(--gold)}
+.vb-vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.vb-video{display:flex;flex-direction:column;padding:0;overflow:hidden;text-decoration:none;color:inherit}
+.vb-video .th{height:130px;position:relative;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 70% 30%,rgba(95,224,245,.25),transparent 55%),linear-gradient(135deg,#061326,#12305a)}
+.vb-video .th::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--gold)}
+.vb-video .play{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--gold);box-shadow:0 8px 22px rgba(0,0,0,.4)}
+.vb-video .play svg{width:22px;height:22px;fill:#10223d;margin-left:3px}
+.vb-video .bd{display:flex;flex-direction:column;gap:6px;padding:18px 20px 20px;flex:1}
+.vb-video .who{font-size:13.5px;font-weight:700;color:var(--blue)}.vb-video h3{margin:0;font-size:18.5px}.vb-video p{margin:0}
+.vb-video .go{margin-top:auto;padding-top:8px;font-weight:800;color:var(--gold)}
+.vb-note{margin:22px 0 0;font-size:14px;color:#cfddf0}
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+/* responsive */
+@media(max-width:1000px){.metrics-grid{grid-template-columns:repeat(3,1fr)}.impact-grid,.biz-grid,.cap-grid,.apps-grid,.show-grid,.vb-grid3{grid-template-columns:repeat(2,1fr)}.principles{grid-template-columns:repeat(2,1fr)}.hero-grid,.about-grid,.band-grid,.contact-grid,.section-head{grid-template-columns:1fr}.tm{grid-template-columns:1fr}}
+@media(max-width:900px){.menu-toggle{display:grid}.nav{display:none;position:fixed;left:0;right:0;top:62px;flex-direction:column;align-items:stretch;gap:0;padding:14px 24px 22px;background:#071428;border-bottom:2px solid var(--gold);max-height:calc(100vh - 62px);overflow:auto}.nav.open{display:flex}.nav a{padding:12px 0;border-bottom:1px solid #1f3d66}.nav a.btn{margin-top:12px;justify-content:center}.tools{margin-left:auto}}
+@media(max-width:700px){.wrap,.vb-wrap{padding:0 18px}.section,.vb-sec{padding:58px 0}.hero-panel{padding:38px 0}.banner-frame img{height:250px;object-position:88% 20%;max-height:none}.metrics-grid{grid-template-columns:repeat(2,1fr)}.impact-grid,.biz-grid,.cap-grid,.apps-grid,.show-grid,.vb-grid3,.role-grid,.cred-grid,.doc-grid,.principles{grid-template-columns:1fr}.row{grid-template-columns:1fr;gap:2px}.float-contact{display:none}.to-top{bottom:74px}.vb-dock{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:1px;background:var(--gold);padding-bottom:env(safe-area-inset-bottom)}.vb-dock a{flex:1;text-align:center;padding:13px 6px;background:#061326;color:#f6d98f;text-decoration:none;font-weight:800;font-size:14px}.search input{min-width:0;width:100%}.search{width:100%}.brand-name{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
+
+/* banner overlay and trust strip */
+.banner-copy{position:absolute;left:clamp(20px,4vw,64px);top:clamp(16px,3.2vw,42px);z-index:2;max-width:32%;line-height:1.1}
+.banner-copy::before{content:"";position:absolute;left:-70px;top:-60px;width:170%;height:190%;background:radial-gradient(ellipse at 32% 34%,rgba(4,14,32,.7),rgba(4,14,32,0) 68%);z-index:-1;pointer-events:none}
+.banner-copy .eyebrow{font-size:11px;padding:6px 12px}
+.hero .banner-copy h1{font-size:clamp(26px,3.7vw,54px);margin:12px 0 0;text-shadow:0 2px 20px rgba(0,0,0,.65)}
+.hero-panel{padding:42px 0 52px}
+.hero .banner-copy h1 span{text-shadow:none;filter:drop-shadow(0 2px 12px rgba(0,0,0,.6))}
+.trust{background:linear-gradient(90deg,#0b1f3c,#12315a);border-bottom:1px solid #27466f;border-top:1px solid #27466f}
+.trust-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:0}
+.trust-item{display:flex;gap:11px;align-items:center;padding:16px 14px;border-right:1px solid #27466f;color:var(--gold);font-size:20px}
+.trust-item:last-child{border-right:0}
+.trust-item b{display:block;color:#fff;font:800 13px Manrope;line-height:1.25}
+.trust-item span{display:block;color:#cfddf0;font-size:12px;line-height:1.35;font-family:"DM Sans"}
+.hero-facts .avail{color:#7ff0b0}
+.avail-pill{display:inline-flex;gap:8px;align-items:center;padding:7px 13px;border-radius:999px;border:1px solid rgba(127,240,176,.5);color:#7ff0b0;font:800 12px Manrope;white-space:nowrap}
+.avail-pill i{width:8px;height:8px;border-radius:50%;background:#46e08a;animation:pulse 2s infinite}
+.ver-card{display:flex;gap:16px;align-items:flex-start}
+.ver-card h3{margin-bottom:6px}
+/* message form */
+.msg{margin-top:26px;padding:24px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(150deg,var(--c1),var(--c2))}
+.msg h3{font-size:19px;margin-bottom:14px}
+.msg-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.msg label{display:block;margin-bottom:12px;font:700 12px Manrope;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.msg input,.msg textarea{display:block;width:100%;margin-top:6px;padding:11px 13px;border-radius:10px;border:1px solid #4b6f9c;background:#0b1f3c;color:#fff;font:15px "DM Sans",Arial,sans-serif}
+.msg input:focus,.msg textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.msg small{display:block;margin-top:10px;color:#cfddf0}
+@media(max-width:1500px){.avail-pill{display:none}}
+@media(max-width:1100px){.trust-grid{grid-template-columns:repeat(3,1fr)}.trust-item{border-bottom:1px solid #27466f}}
+@media(max-width:700px){.banner-copy{max-width:58%;left:16px;top:14px}.banner-copy .eyebrow{font-size:9.5px;padding:5px 9px;letter-spacing:.08em}.hero .banner-copy h1{font-size:24px;margin-top:8px}.trust-grid{grid-template-columns:1fr 1fr}.trust-item{padding:12px 10px;font-size:18px}.msg-row{grid-template-columns:1fr}}
+@media print{.topbar,.trust,.msg,.avail-pill,.float-contact,.to-top,.vb-dock,.toast,.filters,.search,.hero-actions,.vb-orn,.progress{display:none!important}*{background:#fff!important;color:#111!important;box-shadow:none!important;text-shadow:none!important;-webkit-text-fill-color:#111!important}.js .reveal{opacity:1!important;transform:none!important}.banner-frame{background:#fff!important;border:0}.banner-frame img{max-height:none;height:auto}.section,.vb-sec{padding:24px 0;break-inside:avoid}a{color:#174d78!important;text-decoration:underline}.impact-card,.biz-card,.role-card,.app-card,.cap-card,.cred-card,.t-card,.snapshot,.doc-card,.contact-card{border:1px solid #bbb!important}}
+
 </style>
 </head>
 <body>
@@ -193,9 +306,8 @@ document.documentElement.dataset.theme=t;})();
 <header class="topbar">
  <div class="topbar-inner">
   <a class="brand" href="#home" aria-label="Venkateswara Rao Banday — back to top"><span class="brand-mark">VB</span><span class="brand-name">Venkateswara Rao Banday<b>.</b></span></a>
-  <nav class="nav" id="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#roles">Target roles</a><a href="#projects">Projects</a><a href="#apps">Free apps</a><a href="#documents">Documents</a><a class="btn btn-gold btn-sm" href="#contact">Let’s connect <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></nav>
-  <div class="tools">
-   <button class="icon-btn" id="themeToggle" type="button" data-sun="<svg class=&quot;i&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;><circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;5&quot;/><line x1=&quot;12&quot; y1=&quot;1&quot; x2=&quot;12&quot; y2=&quot;3&quot;/><line x1=&quot;12&quot; y1=&quot;21&quot; x2=&quot;12&quot; y2=&quot;23&quot;/><line x1=&quot;4.22&quot; y1=&quot;4.22&quot; x2=&quot;5.64&quot; y2=&quot;5.64&quot;/><line x1=&quot;18.36&quot; y1=&quot;18.36&quot; x2=&quot;19.78&quot; y2=&quot;19.78&quot;/><line x1=&quot;1&quot; y1=&quot;12&quot; x2=&quot;3&quot; y2=&quot;12&quot;/><line x1=&quot;21&quot; y1=&quot;12&quot; x2=&quot;23&quot; y2=&quot;12&quot;/><line x1=&quot;4.22&quot; y1=&quot;19.78&quot; x2=&quot;5.64&quot; y2=&quot;18.36&quot;/><line x1=&quot;18.36&quot; y1=&quot;5.64&quot; x2=&quot;19.78&quot; y2=&quot;4.22&quot;/></svg>" data-moon="<svg class=&quot;i&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;><path d=&quot;M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z&quot;/></svg>" aria-label="Switch theme"></button>
+  <nav class="nav" id="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#verified">Verified</a><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#strengths">Operations + IT</a><a href="#roles">Target roles</a><a href="#projects">Projects</a><a href="#apps">Free apps</a><a href="#leadership">Leadership</a><a href="#documents">Documents</a><a class="btn btn-gold btn-sm" href="#contact">Let’s connect <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></nav>
+  <div class="tools"><span class="avail-pill"><i></i> Available now</span>
    <button class="icon-btn" id="shareBtn" type="button" aria-label="Share this portfolio"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></button>
    <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation" data-open="<svg class=&quot;i&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;><line x1=&quot;3&quot; y1=&quot;12&quot; x2=&quot;21&quot; y2=&quot;12&quot;/><line x1=&quot;3&quot; y1=&quot;6&quot; x2=&quot;21&quot; y2=&quot;6&quot;/><line x1=&quot;3&quot; y1=&quot;18&quot; x2=&quot;21&quot; y2=&quot;18&quot;/></svg>" data-close="<svg class=&quot;i&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;><line x1=&quot;18&quot; y1=&quot;6&quot; x2=&quot;6&quot; y2=&quot;18&quot;/><line x1=&quot;6&quot; y1=&quot;6&quot; x2=&quot;18&quot; y2=&quot;18&quot;/></svg>"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
   </div>
@@ -204,31 +316,32 @@ document.documentElement.dataset.theme=t;})();
 </header>
 
 <main id="main">
-<section class="hero hero-banner" id="home">
- <div class="hero-media">
-  <img src="assets/vb-banner.webp" width="2048" height="768" alt="Venkateswara Rao Banday in a navy suit, with the London skyline and a global network map behind him" fetchpriority="high">
-  <div class="hero-banner-copy">
-   <div class="eyebrow"><span class="pulse"></span> Programme · Operations · Digital Innovation</div>
-   <h1>Leading transformation.<br><span>Delivering measurable outcomes.</span></h1>
-  </div>
- </div>
-</section>
-<div class="hero-inner hero-intro">
-  <div class="hero-copy">
-   <p class="hero-lead">I’m Venkateswara Rao Banday (VB) — a senior programme, operations and transformation leader with 30+ years across IT/ERP, supply chain, logistics, FMCG and manufacturing. I turn complex portfolios into measurable business outcomes, combining disciplined delivery with practical digital innovation.</p>
-   <div class="hero-facts"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> London, United Kingdom</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> Right to work in the UK and India · No visa sponsorship required</span></div>
+<section class="hero" id="home">
+ <div class="banner-frame"><img src="assets/vb-banner.webp" width="2048" height="768" alt="Venkateswara Rao Banday in a navy suit, with the London skyline and a global network map behind him" fetchpriority="high">
+  <div class="banner-copy"><div class="eyebrow"><span class="pulse"></span> Multi-sector leadership · UK &amp; India</div><h1>Venkateswara Rao <span>Banday</span></h1></div></div>
+ <div class="hero-panel"><div class="wrap hero-grid">
+  <div class="hero-main">
+   <p class="vb-sub">Supply Chain | Procurement | FMCG &amp; Manufacturing | Programme &amp; Project Delivery | ERP / SAP | Logistics &amp; EXIM | Construction | AI-enabled Transformation</p>
+   <p class="hero-lead">Multi-sector operations, supply chain and business transformation leader with 30+ years of experience spanning technology, ERP, FMCG, manufacturing, procurement, shipping, port logistics, imports and exports, warehousing, construction and digital transformation. Progressed from hands-on programming and systems roles to Assistant General Manager-level leadership, combining operational execution with programme governance, commercial negotiation, cost control and technology-enabled change. Known for diagnosing complex operating problems, aligning teams and partners, strengthening controls and delivering practical, measurable improvements.</p>
+   <div class="hero-facts"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> London, United Kingdom</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> Right to work in the UK and India · No visa sponsorship required</span><span class="avail"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Available to join immediately</span></div>
    <div class="hero-actions">
     <a class="btn btn-gold" href="#contact">Discuss an opportunity <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
     <a class="btn btn-outline-light" href="documents/Venkateswararao_Banday_Executive_CV_Refined.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> View UK CV</a>
     <button class="btn btn-outline-light" type="button" data-vcard><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg> Save contact</button>
    </div>
-   <p class="hero-note">I build practical digital tools, share knowledge freely and help teams turn strategy into delivery.</p>
   </div>
-</div>
-
-<section class="metrics" aria-label="Career at a glance"><div class="metrics-grid"><div class="metric"><strong data-count="30" data-prefix="" data-suffix="+">30+</strong><span>Years of experience</span></div><div class="metric"><strong data-count="50" data-prefix="₹" data-suffix="Cr+">₹50Cr+</strong><span>Portfolio managed</span></div><div class="metric"><strong data-count="20" data-prefix="₹" data-suffix="Cr+">₹20Cr+</strong><span>Cost savings delivered</span></div><div class="metric"><strong data-count="10" data-prefix="" data-suffix="+">10+</strong><span>Countries operated</span></div><div class="metric"><strong data-count="50" data-prefix="" data-suffix="+">50+</strong><span>Certifications &amp; learning</span></div></div></section>
+  <aside class="hero-side"><strong>Leadership mandate</strong><p>Open to permanent and contract leadership roles spanning operations, supply chain, procurement, programme and project delivery, ERP / SAP, FMCG, manufacturing, construction, logistics, EXIM, warehousing, commercial operations, insurance and AI-enabled transformation. Right to work in the UK and India.</p><div class="chips"><span>PMP</span><span>PRINCE2 7</span><span>PSM II</span><span>Lean Six Sigma GB</span></div></aside>
+ </div></div>
+</section>
+<section class="trust" aria-label="Verified and ready"><div class="wrap trust-grid"><div class="trust-item"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Available immediately</b><span>Ready to start now</span></div></div><div class="trust-item"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div><b>DBS Basic check: clear</b><span>Issued 10 September 2026</span></div></div><div class="trust-item"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><div><b>UK &amp; India right to work</b><span>No sponsorship required</span></div></div><div class="trust-item"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 9 12 4 2 9l10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg><div><b>Credentials evaluated</b><span>IERF: US equivalent of BSc &amp; MBA</span></div></div><div class="trust-item"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-3 5 3-1.5-7.5"/></svg><div><b>PMP · PRINCE2 7 · PSM II</b><span>Lean Six Sigma Green Belt</span></div></div><div class="trust-item"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M8 11h8M5 12H3a9 9 0 0 0 18 0h-2"/></svg><div><b>NCC Naval Wing</b><span>'B' and 'C' certificates</span></div></div></div></section><section class="metrics" aria-label="Career at a glance"><div class="metrics-grid"><div class="metric"><strong data-count="30" data-prefix="" data-suffix="+">30+</strong><span>Years of experience</span></div><div class="metric"><strong data-count="50" data-prefix="₹" data-suffix="Cr+">₹50Cr+</strong><span>Portfolio managed</span></div><div class="metric"><strong data-count="20" data-prefix="₹" data-suffix="Cr+">₹20Cr+</strong><span>Cost savings delivered</span></div><div class="metric"><strong data-count="200" data-prefix="" data-suffix="+">200+</strong><span>Stakeholders engaged</span></div><div class="metric"><strong data-count="10" data-prefix="" data-suffix="+">10+</strong><span>Countries operated</span></div><div class="metric"><strong data-count="13" data-prefix="" data-suffix="+">13+</strong><span>Public digital tools &amp; apps</span></div></div></section>
 <div class="sectors"><div class="wrap"><div class="sector-row" aria-label="Sectors"><span>Supply Chain</span><span>Procurement</span><span>FMCG &amp; Manufacturing</span><span>ERP / SAP</span><span>Logistics &amp; EXIM</span><span>Warehousing</span><span>Construction</span><span>Programme &amp; PMO</span><span>AI-enabled Transformation</span></div></div></div>
 
+<div class="vb-orn" aria-hidden="true"><svg viewBox="0 0 64 28"><path d="M32 3C27 9 27 19 32 25 37 19 37 9 32 3Z"/><path d="M32 25C24 23 19 17 20 9 26 11 30 17 32 25Z"/><path d="M32 25C40 23 45 17 44 9 38 11 34 17 32 25Z"/><path d="M32 25C21 27 12 23 8 16 16 15 26 18 32 25Z"/><path d="M32 25C43 27 52 23 56 16 48 15 38 18 32 25Z"/></svg></div><section class="vb-sec" id="strengths"><div class="vb-wrap"><div class="vb-head"><div class="kicker">How I work</div><h2>Operations and IT, <em>in one profile.</em></h2><p>Most of my results come from running operations well and using technology to make that repeatable. Here is the balance, in numbers.</p></div>
+<div class="vb-grid3">
+<article class="vb-card"><h3>Operations &amp; supply chain</h3><p class="sub">Ports, freight, FMCG and warehousing</p><ul><li><b>6 years</b> of zero liner detention at Krishnapatnam Port</li><li><b>₹20Cr+</b> cumulative cost savings, 2016–2024</li><li><b>500+</b> containers destuffed in three days at peak</li><li><b>36 FTE</b> removed in an FMCG packing unit, with 40% more storage</li><li>CHA rates cut from ₹3,000 to ₹2,000 (import)</li></ul></article>
+<article class="vb-card"><h3>IT, ERP &amp; digital</h3><p class="sub">SAP, PMO, automation and free apps</p><ul><li><b>₹8Cr</b> SAP ERP in 12 months, with a 35% efficiency gain</li><li><b>+30%</b> portfolio success from an Agile/PRINCE2 PMO</li><li><b>+40%</b> warehouse capacity and throughput with WMS, RFID and IoT</li><li><b>−18%</b> transport cost from freight-bidding software</li><li><b>13</b> free live apps built with AI-assisted development</li></ul></article>
+<article class="vb-card"><h3>Leadership &amp; governance</h3><p class="sub">Programmes, budgets and people</p><ul><li><b>30+</b> concurrent programmes, 200+ stakeholders</li><li><b>₹42Cr+</b> annual budgets across 10+ countries</li><li>PMP, PRINCE2 7, PSM II, Lean Six Sigma Green Belt</li><li>Toastmasters Triple Crown (2026) and club officer roles</li><li>Best Performer Award (2022), Batman Award (2015)</li></ul></article>
+</div></div></section>
 <section class="section" id="about">
  <div class="wrap">
   <div class="about-grid">
@@ -238,7 +351,7 @@ document.documentElement.dataset.theme=t;})();
     <p class="lead">I work across programmes, operations and digital initiatives — bringing structure to complexity and helping teams move from ideas to practical outcomes.</p>
     <p>My experience spans ERP and supply chain transformation, PMO governance, construction, warehousing, shipping and logistics, commercial management and operational improvement across multiple markets.</p>
     <p>Alongside my professional work, I explore how AI can make useful knowledge and everyday tools more accessible. I build applications, experiment with workflows and share what I create freely wherever it can help others.</p>
-    <div class="signoff">VB <span>— Venkateswara Rao Banday</span></div>
+    <div class="vb-portrait"><img src="assets/profile-photo.jpg" width="96" height="96" alt="Portrait of Venkateswara Rao Banday" loading="lazy"><div class="signoff" style="margin:0">VB <span>— Venkateswara Rao Banday</span></div></div>
    </div>
    <aside class="snapshot reveal" aria-label="Recruiter snapshot">
     <h3>Recruiter snapshot</h3><p>The essentials, at a glance.</p>
@@ -248,7 +361,9 @@ document.documentElement.dataset.theme=t;})();
      <div class="row"><dt>Open to</dt><dd>Permanent, interim and contract leadership roles</dd></div>
      <div class="row"><dt>Level</dt><dd>Assistant General Manager-level leadership · 30+ concurrent programmes · 200+ stakeholders</dd></div>
      <div class="row"><dt>Certified</dt><dd>PMP · PRINCE2 7 Practitioner · PSM II · Lean Six Sigma Green Belt · ITIL 4</dd></div>
-     <div class="row"><dt>Languages</dt><dd>English · Hindi · Telugu · Tamil</dd></div>
+     <div class="row"><dt>Availability</dt><dd>Immediate · UK &amp; India</dd></div>
+<div class="row"><dt>Checks</dt><dd>DBS Basic clear · IERF credential evaluation</dd></div>
+<div class="row"><dt>Languages</dt><dd>English · Hindi · Telugu · Tamil</dd></div>
     </dl>
     <div class="snapshot-actions"><a class="btn btn-primary btn-sm" href="documents/Venkateswararao_Banday_Executive_CV_Refined.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> CV (PDF)</a><a class="btn btn-outline btn-sm" href="documents/Venkateswararao_Banday_Executive_CV_Refined.docx" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> CV (Word)</a></div>
    </aside>
@@ -262,10 +377,18 @@ document.documentElement.dataset.theme=t;})();
  </div>
 </section>
 
+<section class="section alt" id="verified"><div class="wrap">
+ <div class="section-head reveal"><div><div class="kicker">Verified &amp; ready</div><h2 class="h2">Checked, evaluated <em>and ready to start.</em></h2></div><p>Background, education and eligibility are already in place, so an employer can move quickly. Original documents are available to employers on request.</p></div>
+ <div class="cred-grid">
+  <article class="cred-card ver-card reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><div><h3>Background check</h3><p>Basic DBS certificate issued on 10 September 2026 with no convictions, cautions, reprimands or warnings recorded.</p></div></article>
+  <article class="cred-card ver-card reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 9 12 4 2 9l10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></div><div><h3>Education independently evaluated</h3><p>International Education Research Foundation (NACES member), May 2024: BCA and MBA from St. Peter’s Institute are equivalent to a US Bachelor of Science in Computer Science and Business Administration and a US MBA.</p></div></article>
+  <article class="cred-card ver-card reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><div><h3>Right to work</h3><p>Right to work in the United Kingdom and India. No visa sponsorship required, and available to start immediately.</p></div></article>
+  <article class="cred-card ver-card reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M8 11h8M5 12H3a9 9 0 0 0 18 0h-2"/></svg></div><div><h3>National Cadet Corps, Naval Wing</h3><p>NCC ‘B’ and ‘C’ certificates, Government of India, Ministry of Defence, with the 6(A) Naval Unit in Kakinada. Early grounding in discipline, teamwork and leadership.</p></div></article>
+ </div></div></section>
 <section class="section alt" id="impact">
  <div class="wrap">
   <div class="section-head reveal"><div><div class="kicker">Selected achievements</div><h2 class="h2">Operational change. <em>Measurable impact.</em></h2></div><p>Selected results across supply chain, port operations, ERP, manufacturing, procurement, risk control and programme delivery.</p></div>
-  <div class="impact-grid"><article class="impact-card reveal"><span class="big">6 yrs</span><h3>Zero liner detention</h3><p>Maintained zero liner detention at Krishnapatnam Port from 2018–2024 through disciplined vessel planning, container handling and stakeholder coordination.</p></article><article class="impact-card reveal"><span class="big">500+</span><h3>Containers destuffed in three days</h3><p>Coordinated peak-period destuffing of more than 500 containers in three days, avoiding crores in potential detention costs.</p></article><article class="impact-card reveal"><span class="big">18%</span><h3>Lower transport costs</h3><p>Introduced competitive, destination-wise transporter bidding with rate revisions and service-level escalation.</p></article><article class="impact-card reveal"><span class="big">36 FTE</span><h3>FMCG manpower savings</h3><p>Redesigned packing through piece-rate contracting and operator cross-training, while increasing storage capacity by 40%.</p></article><article class="impact-card reveal"><span class="big">50%+</span><h3>Faster R&amp;D claims preparation</h3><p>Built a Google Sheets and Xero-linked dashboard for financial, timesheet and milestone tracking.</p></article><article class="impact-card reveal"><span class="big">2 months</span><h3>Weighing-system payback</h3><p>Right-sized weighing scales to filling volumes, reducing fill-weight variation and recovering the equipment investment within two months.</p></article></div>
+  <div class="impact-grid"><article class="impact-card reveal"><span class="big">6 yrs</span><h3>Zero liner detention</h3><p>Maintained zero liner detention at Krishnapatnam Port from 2018–2024 through disciplined vessel planning, container handling and stakeholder coordination.</p></article><article class="impact-card reveal"><span class="big">500+</span><h3>Containers destuffed in three days</h3><p>Coordinated peak-period destuffing of more than 500 containers in three days, avoiding an estimated ₹5Cr+ in demurrage (USD 100 per container per day).</p></article><article class="impact-card reveal"><span class="big">18%</span><h3>Lower transport costs</h3><p>Introduced competitive, destination-wise transporter bidding with rate revisions and service-level escalation.</p></article><article class="impact-card reveal"><span class="big">36 FTE</span><h3>FMCG manpower savings</h3><p>Redesigned packing through piece-rate contracting and operator cross-training, while increasing storage capacity by 40%.</p></article><article class="impact-card reveal"><span class="big">50%+</span><h3>Faster R&amp;D claims preparation</h3><p>Built a Google Sheets and Xero-linked dashboard for financial, timesheet and milestone tracking.</p></article><article class="impact-card reveal"><span class="big">2 months</span><h3>Weighing-system payback</h3><p>Right-sized weighing scales to filling volumes, reducing fill-weight variation and recovering the equipment investment within two months.</p></article></div>
   <p class="footnote">Figures come from my project and achievement records. I’m happy to walk through baselines and methods on request.</p>
  </div>
 </section>
@@ -273,7 +396,7 @@ document.documentElement.dataset.theme=t;})();
 <section class="section" id="experience">
  <div class="wrap">
   <div class="section-head reveal"><div><div class="kicker">Professional experience</div><h2 class="h2">A career built across <em>technology and operations.</em></h2></div><p>From hands-on programming in 1994 to Assistant General Manager-level leadership across programmes, supply chain and logistics.</p></div>
-  <div class="timeline"><div class="t-item reveal"><div class="t-card"><span class="t-date">Aug 2024 — Present</span><h3>UK relocation, property management &amp; leadership development</h3><div class="t-org">London, UK · with a period in India, Mar–Jul 2026</div><p>Managing family-owned rental property matters, serving as Vice President Public Relations (VPR) and Treasurer of Bouncing Onward DTM Speakers and Leaders, developing leadership communication skills and completing AI / generative AI and quantum computing learning.</p></div></div><div class="t-item reveal"><div class="t-card"><span class="t-date">Sep 2016 — Jul 2024</span><h3>Assistant General Manager — IT, Operations, Shipping &amp; Logistics</h3><div class="t-org">3F Industries Limited · Chennai and Krishnapatnam Port</div><p>Held P&amp;L and delivery accountability for 30+ concurrent programmes across IT, ERP, construction, warehousing and logistics, with annual budgets of Rs.42Cr+ and 200+ stakeholders.</p><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Directed an ₹8Cr, 12-month SAP ERP implementation across Supply Chain, Manufacturing, Finance and HR; improved system efficiency by 35%.</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Established an Agile / PRINCE2 hybrid PMO using JIRA and MS Project; improved portfolio project success by 30%.</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Led an 8-month, 15,000 sq. ft. warehouse expansion using WMS, RFID, conveyor automation and IoT; capacity and throughput up 40%, costs down 20%.</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Achieved zero liner detention at Krishnapatnam Port for six consecutive years (2018–2024).</span></li></ul></div></div><div class="t-item reveal"><div class="t-card"><span class="t-date">Apr 2002 — Aug 2016</span><h3>Senior Project Manager — IT, ERP, Operations &amp; Supply Chain</h3><div class="t-org">3F Industries Limited · Chennai</div><p>Managed IT, ERP, construction and manufacturing portfolios across 10+ markets, including Oracle and SAP ERP programmes and annual vendor procurement of Rs.17Cr+.</p><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Led Oracle and SAP ERP programmes for logistics, inventory and production planning, improving efficiency by 25%.</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Relocated import operations to a closer port, reducing inland transport costs by 20%.</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Designed ERP-aligned training for 200+ users, increasing employee performance by 35% while reducing training costs by 10%.</span></li></ul></div></div><div class="t-item reveal"><div class="t-card"><span class="t-date">Jul 2000 — Mar 2002</span><h3>Supply Chain &amp; Operations Manager — FMCG, Warehouse &amp; IT</h3><div class="t-org">3F Industries Limited · Kakinada</div><p>Implemented WMS and inventory control systems and redesigned warehouse operations, improving space utilisation by 35% and reaching 95% on-time delivery.</p></div></div><div class="t-item reveal"><div class="t-card"><span class="t-date">1994 — 2000</span><h3>Earlier career</h3><div class="t-org">IT administration, systems programming and executive support</div><p>Harshvardhan Chemicals &amp; Minerals Limited and Anuraag Computer Technology.</p></div></div></div>
+  <div class="timeline"><div class="t-item reveal"><div class="t-card"><span class="t-date">Aug 2024 — Present</span><h3>Independent Consultant — IT Projects, Operations &amp; Supply Chain</h3><div class="t-org">London, UK · Consulting and independent project work</div><p>Continuing professional work across IT projects, operations and supply chain while building practical digital tools and strengthening capabilities in AI-enabled workflows, programme delivery and stakeholder communication. Also serving in Toastmasters club leadership roles, including Treasurer and Vice President Public Relations.</p></div></div><div class="t-item reveal"><div class="t-card"><span class="t-date">Sep 2016 — Jul 2024</span><h3>Assistant General Manager — IT, Operations, Shipping &amp; Logistics</h3><div class="t-org">3F Industries Limited · Chennai and Krishnapatnam Port</div><p>Held P&amp;L and delivery accountability for 30+ concurrent programmes across IT, ERP, construction, warehousing and logistics, with annual budgets of Rs.42Cr+ and 200+ stakeholders.</p><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Directed an ₹8Cr, 12-month SAP ERP implementation across Supply Chain, Manufacturing, Finance and HR; improved system efficiency by 35%.</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Established an Agile / PRINCE2 hybrid PMO using JIRA and MS Project; improved portfolio project success by 30%.</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Led an 8-month, 15,000 sq. ft. warehouse expansion using WMS, RFID, conveyor automation and IoT; capacity and throughput up 40%, costs down 20%.</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Achieved zero liner detention at Krishnapatnam Port for six consecutive years (2018–2024), removing detention and storage charges of ₹1–2Cr a year paid previously, and cut handling and repacking costs by about ₹2Cr a year.</span></li></ul></div></div><div class="t-item reveal"><div class="t-card"><span class="t-date">Apr 2002 — Aug 2016</span><h3>Senior Project Manager — IT, ERP, Operations &amp; Supply Chain</h3><div class="t-org">3F Industries Limited · Chennai</div><p>Managed IT, ERP, construction and manufacturing portfolios across 10+ markets, including Oracle and SAP ERP programmes and annual vendor procurement of Rs.17Cr+.</p><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Led Oracle and SAP ERP programmes for logistics, inventory and production planning, improving efficiency by 25%.</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Relocated import operations to a closer port, reducing inland transport costs by 20%.</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Designed ERP-aligned training for 200+ users, increasing employee performance by 35% while reducing training costs by 10%.</span></li></ul></div></div><div class="t-item reveal"><div class="t-card"><span class="t-date">Jul 2000 — Mar 2002</span><h3>Supply Chain &amp; Operations Manager — FMCG, Warehouse &amp; IT</h3><div class="t-org">3F Industries Limited · Kakinada</div><p>Implemented WMS and inventory control systems and redesigned warehouse operations, improving space utilisation by 35% and reaching 95% on-time delivery.</p></div></div><div class="t-item reveal"><div class="t-card"><span class="t-date">1994 — 2000</span><h3>Earlier career</h3><div class="t-org">IT administration, systems programming and executive support</div><p>Harshvardhan Chemicals &amp; Minerals Limited and Anuraag Computer Technology.</p></div></div></div>
  </div>
 </section>
 
@@ -340,6 +463,8 @@ document.documentElement.dataset.theme=t;})();
  </div>
 </section>
 
+<section class="vb-sec" id="leadership"><div class="vb-wrap"><div class="vb-head"><div class="kicker">Recommended viewing</div><h2>Leadership <em>library.</em></h2><p>Short talks on leading people and teams that I recommend to colleagues and Toastmasters members.</p></div>
+<div class="vb-vgrid"><a class="vb-video" href="https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action" target="_blank" rel="noopener noreferrer"><div class="th"><span class="play"><svg viewBox="0 0 24 24"><path d="M6 3.5v17l15-8.5z"/></svg></span></div><div class="bd"><div class="who">Simon Sinek · TEDxPuget Sound</div><h3>How great leaders inspire action</h3><p>The Golden Circle: why starting with “why” inspires people to follow.</p><span class="go">Watch on TED →</span></div></a><a class="vb-video" href="https://www.ted.com/talks/simon_sinek_why_good_leaders_make_you_feel_safe" target="_blank" rel="noopener noreferrer"><div class="th"><span class="play"><svg viewBox="0 0 24 24"><path d="M6 3.5v17l15-8.5z"/></svg></span></div><div class="bd"><div class="who">Simon Sinek · TED2014</div><h3>Why good leaders make you feel safe</h3><p>Leaders who build trust and a circle of safety around their teams.</p><span class="go">Watch on TED →</span></div></a><a class="vb-video" href="https://www.ted.com/talks/drew_dudley_everyday_leadership" target="_blank" rel="noopener noreferrer"><div class="th"><span class="play"><svg viewBox="0 0 24 24"><path d="M6 3.5v17l15-8.5z"/></svg></span></div><div class="bd"><div class="who">Drew Dudley · TED</div><h3>Everyday leadership</h3><p>Leadership as small, everyday acts, not only big moments.</p><span class="go">Watch on TED →</span></div></a><a class="vb-video" href="https://www.youtube.com/watch?v=LhoLuui9gX8" target="_blank" rel="noopener noreferrer"><div class="th"><span class="play"><svg viewBox="0 0 24 24"><path d="M6 3.5v17l15-8.5z"/></svg></span></div><div class="bd"><div class="who">Amy Edmondson · TEDxHGSE · 11 min</div><h3>Building a psychologically safe workplace</h3><p>Why giving team members a voice matters for learning and performance.</p><span class="go">Watch on YouTube →</span></div></a><a class="vb-video" href="https://www.ted.com/talks/regina_hartley_why_the_best_hire_might_not_have_the_perfect_resume" target="_blank" rel="noopener noreferrer"><div class="th"><span class="play"><svg viewBox="0 0 24 24"><path d="M6 3.5v17l15-8.5z"/></svg></span></div><div class="bd"><div class="who">Regina Hartley · TED</div><h3>Why the best hire might not have the perfect resume</h3><p>A case for hiring for passion and focus, not only a perfect CV.</p><span class="go">Watch on TED →</span></div></a></div><p class="vb-note">Links open the original talks on TED and YouTube. I do not own these videos.</p></div></section>
 <section class="section" id="documents">
  <div class="wrap">
   <div class="section-head reveal"><div><div class="kicker">Documents</div><h2 class="h2">Download my <em>profile pack.</em></h2></div><p>Everything a hiring team needs, available as PDF for reading and Word for editing.</p></div>
@@ -363,7 +488,7 @@ document.documentElement.dataset.theme=t;})();
     <div class="pillar reveal"><span class="n">03</span><div><h3>Learn, adapt and improve</h3><p>Not just showcasing finished work, but helping others gain confidence, experiment and build something of their own.</p></div></div>
    </div>
   </div>
-  <div class="tm reveal"><span class="badge-gold">TRIPLE CROWN · 2026</span><div><h3>Leadership beyond the workplace</h3><p>Completed three levels in the Dynamic Leadership pathway within three months, earning the Toastmasters Triple Crown in District 91. Serving as Vice President Public Relations (VPR) and Treasurer at Bouncing Onward DTM Speakers and Leaders, supporting club communication, visibility and financial stewardship.</p></div><a href="https://www.toastmasters.org/" target="_blank" rel="noopener">Toastmasters International <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></div>
+  <div class="tm reveal"><span class="badge-gold">TRIPLE CROWN · 2026</span><div><h3>Leadership beyond the workplace</h3><p>Completed three levels in the Dynamic Leadership pathway within three months, earning the Toastmasters Triple Crown in District 91. Serving as Vice President Public Relations (VPR) and Treasurer at Bouncing Onward DTM Speakers and Leaders, supporting club communication, visibility and financial stewardship.</p><div class="pathways"><div class="pw"><b>Dynamic Leadership</b><div class="steps"><i class="done">1</i><i class="done">2</i><i class="done">3</i><i class="done">4</i><i class="now">5</i></div><small>Level 4 completed · Level 5 in progress</small></div><div class="pw"><b>Visionary Communication</b><div class="bar"><i></i></div><small>Pathway in progress</small></div></div></div><a href="https://www.toastmasters.org/" target="_blank" rel="noopener">Toastmasters International <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></div>
  </div>
 </section>
 
@@ -384,7 +509,7 @@ document.documentElement.dataset.theme=t;})();
     <a class="contact-card reveal" href="https://wa.me/919962507575" target="_blank" rel="noopener"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span><span><small>WhatsApp · India</small><strong>+91 9962507575</strong></span><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span></a>
     <a class="contact-card reveal" href="https://www.linkedin.com/in/venkateswararao-banday" target="_blank" rel="noopener"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span><span><small>LinkedIn</small><strong>Venkateswara Rao Banday</strong></span><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span></a>
     <a class="contact-card reveal" href="https://github.com/venkatbanday" target="_blank" rel="noopener"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></span><span><small>GitHub</small><strong>github.com/venkatbanday</strong></span><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span></a>
-    <div class="contact-actions"><button class="btn btn-primary btn-sm" type="button" data-vcard><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg> Save contact card</button><button class="btn btn-outline btn-sm" type="button" id="copyContact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy contact details</button></div>
+    <div class="contact-actions"><button class="btn btn-primary btn-sm" type="button" data-vcard><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg> Save contact card</button><button class="btn btn-outline btn-sm" type="button" id="copyContact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy contact details</button></div><form class="msg reveal" id="msgForm"><h3>Send a message</h3><div class="msg-row"><label>Your name<input name="n" required autocomplete="name"></label><label>Company or role<input name="c" autocomplete="organization"></label></div><label>Your email<input name="e" type="email" required autocomplete="email"></label><label>Message<textarea name="m" rows="4" required></textarea></label><button class="btn btn-gold" type="submit">Send by email</button><small>Opens your email app with the message ready to send.</small></form>
    </div>
   </div>
   <div class="final-note reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.7 1.8L21.5 17.5l-1.8.7L19 20l-.7-1.8-1.8-.7 1.8-.7z"/></svg> If this work has been useful, please consider sharing it with someone who may benefit.</div>
@@ -404,6 +529,41 @@ document.documentElement.dataset.theme=t;})();
 <a class="float-contact" href="#contact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> Let’s talk</a>
 <a class="to-top" id="toTop" href="#home" aria-label="Back to top"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg></a>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="assets/main.js" defer></script>
+<nav class="vb-dock" aria-label="Quick contact"><a href="https://www.linkedin.com/in/venkateswararao-banday">LinkedIn</a><a href="mailto:venkatesh.banday@gmail.com">Email</a><a href="documents/Venkateswararao_Banday_Executive_CV_Refined.pdf">CV</a></nav>
+<script>
+(function(){
+var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var toast=$('#toast');
+function say(m){if(!toast)return;toast.textContent=m;toast.classList.add('show');clearTimeout(say.t);say.t=setTimeout(function(){toast.classList.remove('show')},2200)}
+/* reveal on scroll */
+var rv=$$('.reveal');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});rv.forEach(function(el){io.observe(el)})}else{rv.forEach(function(el){el.classList.add('in')})}
+/* animated counters */
+function count(el){var n=parseFloat(el.getAttribute('data-count')),p=el.getAttribute('data-prefix')||'',s=el.getAttribute('data-suffix')||'',t0=null,d=1400;if(isNaN(n))return;function f(t){if(!t0)t0=t;var k=Math.min((t-t0)/d,1),v=Math.round(n*(1-Math.pow(1-k,3)));el.textContent=p+v+s;if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+var cs=$$('[data-count]');
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){count(e.target);co.unobserve(e.target)}})},{threshold:.6});cs.forEach(function(el){co.observe(el)})}
+/* progress, to-top, scrollspy */
+var prog=$('#progress'),top=$('#toTop'),links=$$('.nav a[href^="#"]:not(.btn)'),secs=links.map(function(a){return $(a.getAttribute('href'))});
+function onScroll(){var d=document.documentElement,h=d.scrollHeight-d.clientHeight;if(prog)prog.style.width=(h>0?d.scrollTop/h*100:0)+'%';if(top)top.classList.toggle('on',d.scrollTop>700);var y=d.scrollTop+120,cur=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});links.forEach(function(a,i){a.classList.toggle('on',i===cur)})}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* mobile menu */
+var mt=$('#menuToggle'),nav=$('#nav');
+if(mt&&nav){mt.addEventListener('click',function(){var o=nav.classList.toggle('open');mt.setAttribute('aria-expanded',o)});nav.addEventListener('click',function(e){if(e.target.closest('a')){nav.classList.remove('open');mt.setAttribute('aria-expanded',false)}})}
+/* filters and search */
+function setup(fid,gid,sid,eid){var f=$(fid),g=$(gid);if(!f||!g)return;var q=sid?$(sid):null,em=eid?$(eid):null,cat='All';
+ function run(){var term=q?q.value.trim().toLowerCase():'',shown=0;$$('[data-category]',g).forEach(function(c){var okc=cat==='All'||c.getAttribute('data-category')===cat||c.getAttribute('data-category')==='All',okt=!term||c.textContent.toLowerCase().indexOf(term)>-1,ok=okc&&okt;c.hidden=!ok;c.style.display=ok?'':'none';if(ok&&c.getAttribute('data-category')!=='All')shown++});if(em)em.hidden=shown>0}
+ f.addEventListener('click',function(e){var b=e.target.closest('.filter');if(!b)return;cat=b.getAttribute('data-filter');$$('.filter',f).forEach(function(x){x.setAttribute('aria-pressed',x===b)});run()});
+ if(q)q.addEventListener('input',run)}
+setup('#bizFilters','#bizGrid');setup('#appFilters','#appGrid','#appSearch','#appEmpty');
+/* contact: vCard, copy, share */
+var VC=['BEGIN:VCARD','VERSION:3.0','N:Banday;Venkateswara Rao;;;','FN:Venkateswara Rao Banday','TITLE:Operations, Supply Chain & Business Transformation Leader','TEL;TYPE=CELL:+447391522993','TEL;TYPE=CELL:+919962507575','EMAIL:venkatesh.banday@gmail.com','URL:https://www.linkedin.com/in/venkateswararao-banday','ADR;TYPE=WORK:;;;London;;;United Kingdom','END:VCARD'].join('\r\n');
+$$('[data-vcard]').forEach(function(b){b.addEventListener('click',function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([VC],{type:'text/vcard'}));a.download='Venkateswara-Rao-Banday.vcf';document.body.appendChild(a);a.click();a.remove();say('Contact card downloaded')})});
+var cc=$('#copyContact');if(cc)cc.addEventListener('click',function(){var t='Venkateswara Rao Banday\nvenkatesh.banday@gmail.com\nUK: +44 7391 522993\nIndia: +91 9962507575\nlinkedin.com/in/venkateswararao-banday';(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){say('Contact details copied')},function(){say('Copy not available here')})});
+var sh=$('#shareBtn');if(sh)sh.addEventListener('click',function(){var u=location.href.split('#')[0];if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){say('Link copied')})}else{say('Copy the address bar link to share')}});
+var mf=$('#msgForm');if(mf)mf.addEventListener('submit',function(e){e.preventDefault();var f=new FormData(mf),sub='Opportunity enquiry from '+f.get('n'),body='Name: '+f.get('n')+'\nCompany or role: '+(f.get('c')||'')+'\nEmail: '+f.get('e')+'\n\n'+f.get('m');location.href='mailto:venkatesh.banday@gmail.com?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);say('Opening your email app')});
+var y=$('#year');if(y)y.textContent=new Date().getFullYear();
+})();
+
+</script>
 </body>
 </html>
