@@ -1,56 +1,36 @@
-# Venkateswararao Banday — Executive Portfolio
+# Executive portfolio website upgrade
 
-Public portfolio site for **Venkateswararao Banday (VB)** — multi-sector operations, supply chain and business transformation leader based in London, with the right to work in the UK and India.
+## Files in this package
 
-**Live site:** https://venkatbanday.github.io/venkateswararao-banday-portfolio/
-**GitHub:** https://github.com/venkatbanday · **LinkedIn:** https://www.linkedin.com/in/venkateswararao-banday
+- `index.html` — replacement homepage and complete executive portfolio.
+- `case-studies.html` — standalone case-study page.
+- `assets/vb-banner.png` — supplied profile banner image.
+- `robots.txt` — crawler instructions.
+- `sitemap.xml` — sitemap for the GitHub Pages website.
+- `documents/` — place the two CV downloads here.
 
-## Deploying on GitHub Pages
+## Upload to GitHub Pages
 
-1. Upload the **contents** of this folder to the **root** of the `venkateswararao-banday-portfolio` repository (`index.html` must sit at the top level, not inside another folder).
-2. Keep the folder structure exactly as below — the page loads its styles, script and images from `assets/`.
-3. In GitHub: **Settings → Pages → Build and deployment → Deploy from a branch**, branch `main`, folder `/ (root)`. Save.
-4. After a minute or two the site is live at the URL above.
+1. Open `https://github.com/venkatbanday/venkateswararao-banday-portfolio`.
+2. Select the `main` branch.
+3. Upload the contents of this package to the repository root (not the ZIP file itself).
+4. Replace the existing `index.html` when GitHub asks.
+5. Add/replace `case-studies.html`, `robots.txt`, `sitemap.xml`, and the `assets` folder.
+6. Create a folder named `documents` and upload:
+   - `Venkateswarao_Banday_ATS_Executive_CV.pdf`
+   - `Venkateswarao_Banday_ATS_Executive_CV.docx`
+7. Commit the changes to `main`.
+8. Wait for GitHub Pages to publish, then open the website in a private/incognito window and test all links.
 
-## Repository structure
+## Important content checks before publishing
 
-```
-index.html            Main page (all content)
-404.html              Friendly "page not found" screen
-favicon.svg           Browser icon
-robots.txt            Search-engine rules
-sitemap.xml           Sitemap for search engines
-.nojekyll             Tells GitHub Pages to serve files as-is
-assets/
-  styles.css          All styling (light + dark themes)
-  main.js             Interactions (theme, filters, search, contact card)
-  vb-banner.webp      Hero banner (web-optimised)
-  vb-banner.png       Full-resolution banner (download)
-  og-image.jpg        1200×630 preview image for LinkedIn / WhatsApp / social shares
-  apple-touch-icon.png
-documents/            CV, LinkedIn profile, selected projects and
-                      digital products register (PDF + Word)
-```
+- Confirm every financial metric against source records. The website uses approximate GBP equivalents where shown in the CV.
+- Add supporting documents or evidence only when safe to disclose.
+- Do not add fabricated testimonials, endorsements, client logos, project images or video links.
+- The existing applications catalogue was not automatically recreated in this replacement homepage. Add verified application URLs to a separate portfolio/apps section once each live URL and current status has been checked.
+- The contact method uses email and WhatsApp links; no backend contact form or visitor tracking is installed.
+- CV download links work after the CV files are uploaded to `documents/`.
 
-## Features
+## SEO and privacy
 
-- Responsive layout with automatic light / dark theme (follows the visitor's device; manual toggle)
-- Recruiter snapshot, achievements, timeline experience, target-role families and credentials
-- Nine business-transformation projects with sector filters
-- Thirteen free live apps with category filter and search, plus five project showcases
-- Download centre for CV and profile documents (PDF and Word) and a one-click "Save contact" card (.vcf)
-- Social-share preview image, structured data and sitemap for search visibility
-- Keyboard-accessible, skip link, reduced-motion support and print-friendly styling
-
-## Updating content
-
-Edit `index.html` directly (plain HTML). To add a new app, copy an existing `app-card` block in the `appGrid` section and change the title, description, category and link. Colours and fonts are controlled by the variables at the top of `assets/styles.css`.
-
-
-## Latest recruiter-profile refinements
-- Full display name: **Venkateswara Rao Banday** (VB).
-- Hero banner uses the supplied London/global-network portrait artwork with left-aligned headline and readable dark overlay.
-- Recruiter-facing UK work-authorisation statement: **Right to work in the UK and India; no visa sponsorship required.**
-- Toastmasters leadership is shown as **Vice President Public Relations (VPR) and Treasurer — Bouncing Onward DTM Speakers and Leaders**.
-- LinkedIn Profile ID is included in the website and document headers/footers: https://www.linkedin.com/in/venkateswararao-banday
-- Word and PDF profile documents have consistent page margins, paragraph spacing, headings and profile identifiers.
+The page includes page title, description, canonical URL, Open Graph metadata and Person structured data. No analytics, cookies or tracking scripts are included.
