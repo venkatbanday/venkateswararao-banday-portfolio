@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://venkatbanday.github.io/venkateswararao-banday-portfolio/sitemap.xml
